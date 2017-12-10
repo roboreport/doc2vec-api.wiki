@@ -14,4 +14,4 @@ Please refer this blog for the usage of word2vec/doc2vec-api.
 
 5. 한국어-word2vec-데모-사이트-만들기 [링크](http://adana.tistory.com/entry/%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%89%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C-%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-5-%ED%95%9C%EA%B5%AD%EC%96%B4-word2vec-%EB%8D%B0%EB%AA%A8-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
-6. doc2vec으로 문사 유사도 측정하기[링크](http://kugancity.tistory.com/entry/%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%89%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C-%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B05-doc2vec%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%82%AC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0)
+6. doc2vec으로 문사 유사도 측정하기[링크] (http://kugancity.tistory.com/entry/%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%89%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C-%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B05-doc2vec%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%82%AC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0)
