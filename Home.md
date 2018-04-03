@@ -17,5 +17,4 @@ Please refer this blog for the usage of word2vec/doc2vec-api.
 6. doc2vec으로 문사 유사도 측정하기 [링크](http://kugancity.tistory.com/entry/%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%89%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C-%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B05-doc2vec%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%82%AC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ### 챗 봇 만들기 (dialogflow, 카카오톡 플러스친구)
-챗 봇 관련 github 분리했습니다. 앞으로 챗 봇 관련 코드들은 여기로 업데이트 합니다.  
-챗 봇 github [링크](https://github.com/roboreport/chatbot) 
+챗 봇 관련 github 분리했습니다. 앞으로 챗 봇 관련 코드들은 여기[링크](https://github.com/roboreport/chatbot) 로 업데이트 합니다.  
